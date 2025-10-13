@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "flowbite";
+
+@theme {
+  --color-main: #1abc9c;
+  --color-secondary: #2c3e50;
+  --color-tertiary: #1a252f;
+  --color-overlay: #1abc9cdf;
+  --color-layer: #0d6efd40;
+  --text-size1: 2.5rem;
+  --text-size2: 1.75rem;
+  --text-size3: 2rem;
+  --text-size4: 7rem;
+}
+
+@layer base {
+  h1 {
+    font-size: var(--text-size1);
+  }
+  h2 {
+    font-size: var(--text-size2);
+  }
+}
+
+@layer utilities {
+  .container {
+    margin-inline: auto;
+  }
+  .starr::before {
+    content: "";
+    width: 5rem;
+    height: 0.25rem;
+    background-color: var(--color-secondary);
+    position: absolute;
+    top: 0.6rem;
+    right: 2.5rem;
+  }
+  .starr::after {
+    content: "";
+    width: 5rem;
+    height: 0.25rem;
+    background-color: var(--color-secondary);
+    position: absolute;
+    top: 0.6rem;
+    left: 2.5rem;
+  }
+  .star::before {
+    content: "";
+    width: 5rem;
+    height: 0.25rem;
+    background-color: white;
+    position: absolute;
+    top: 0.6rem;
+    right: 2.5rem;
+  }
+  .star::after {
+    content: "";
+    width: 5rem;
+    height: 0.25rem;
+    background-color: white;
+    position: absolute;
+    top: 0.6rem;
+    left: 2.5rem;
+  }
+  .navbar {
+    transition: all 0.3s;
+  }
+  .small-navbar {
+    padding: 0.1rem 6rem;
+  }
+}
+
+@layer components {
+}
